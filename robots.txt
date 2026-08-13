@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://telldakidd.github.io/tp-top-barber-shop/sitemap.xml
