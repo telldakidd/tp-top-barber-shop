@@ -2,30 +2,30 @@
    Derived from najalabee-medspa/styles.css by tools/extract_css.py.
    Do not hand-edit: re-run the extractor, or add rules to _dental.css instead. */
 :root {
-  --bg: #fffaf3;
-  --bg-alt: #f6ece0;
-  --ink: #2c2620;
-  --ink-soft: #5f5346;
-  --brand: #2f5d50;
-  --brand-deep: #204036;
-  --accent: #a84e22;
-  --accent-soft: #eebd99;
-  --surface: #fffdfa;
-  --radius: 20px;
-  --bg-rgb: 255, 250, 243;
-  --bg-alt-rgb: 246, 236, 224;
-  --brand-rgb: 47, 93, 80;
-  --brand-deep-rgb: 32, 64, 54;
-  --accent-rgb: 168, 78, 34;
-  --accent-soft-rgb: 238, 189, 153;
-  --shadow-rgb: 44, 38, 32;
-  --heading: #204036;
-  --on-brand: #fffaf3;
-  --on-brand-deep: #fffaf3;
-  --on-accent: #fffaf3;
-  --shadow: 0 18px 50px rgba(44, 38, 32, 0.10);
-  --font-display: "Lora", Georgia, serif;
-  --font-body: "Source Sans 3", -apple-system, sans-serif;
+  --bg: #fbfaf7;
+  --bg-alt: #eceef2;
+  --ink: #15161c;
+  --ink-soft: #4a4f5c;
+  --brand: #16305c;
+  --brand-deep: #0e2144;
+  --accent: #a41220;
+  --accent-soft: #dbe2ec;
+  --surface: #ffffff;
+  --radius: 4px;
+  --bg-rgb: 251, 250, 247;
+  --bg-alt-rgb: 236, 238, 242;
+  --brand-rgb: 22, 48, 92;
+  --brand-deep-rgb: 14, 33, 68;
+  --accent-rgb: 164, 18, 32;
+  --accent-soft-rgb: 219, 226, 236;
+  --shadow-rgb: 21, 22, 28;
+  --heading: #0e2144;
+  --on-brand: #fbfaf7;
+  --on-brand-deep: #fbfaf7;
+  --on-accent: #fbfaf7;
+  --shadow: 0 18px 50px rgba(21, 22, 28, 0.10);
+  --font-display: "Archivo", "Helvetica Neue", sans-serif;
+  --font-body: "Barlow", -apple-system, sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
